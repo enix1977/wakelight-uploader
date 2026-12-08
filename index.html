@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wakelight Uploader</title>
+<style>
+  :root { --bg: #fbf8f2; --ink: #2b2118; --muted: #6b5d4f; --rule: #d9cdb8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1d1a16; --ink: #ece4d6; --muted: #b3a592; --rule: #4a4136; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.7 Georgia, "Times New Roman", "Yu Mincho", serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.3; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 2em 0 .4em; }
+  .meta { color: var(--muted); margin: 0 0 2em; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 3em 0; }
+  a { color: inherit; overflow-wrap: anywhere; }
+  ul { padding-left: 1.3em; }
+  nav { color: var(--muted); font-size: .95rem; }
+  footer { margin-top: 3em; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#en">English</a> ・ <a href="#ja">日本語</a> ・ <a href="privacy.html">Privacy Policy / プライバシーポリシー</a></nav>
+
+<section id="en" lang="en">
+<h1>Wakelight Uploader</h1>
+<p class="meta">A private publishing tool for the YouTube channel
+<a href="https://www.youtube.com/@Wakelight-f4g">Wakelight</a>.</p>
+
+<h2>About the channel</h2>
+<p>Wakelight publishes Celtic and medieval-fantasy instrumental ambience for the long hours between midnight and
+morning — for studying, writing, reading and working alone. Each release is one place, named once and never
+repeated, set to watercolour paintings of a travelling musician and a russet-and-white dog on the road.</p>
+
+<h2>What this application does</h2>
+<p>Wakelight Uploader is used by the operator of the channel, on the operator’s own computer, to publish the
+channel’s own videos through the YouTube Data API. It:</p>
+<ul>
+  <li>uploads finished videos to the channel as private videos, scheduled to go public at a set time;</li>
+  <li>sets each video’s title, description, tags and thumbnail, in English, with a Japanese translation when one is prepared;</li>
+  <li>confirms that the correct channel is signed in before uploading anything;</li>
+  <li>checks that each upload has finished processing, and reads the status of the channel’s own videos;</li>
+  <li>removes one of the channel’s own videos only when the operator replaces it with a new version.</li>
+</ul>
+<p><strong>Who can use it.</strong> Only the operator of Wakelight. The application is not offered to the public,
+and there is no sign-up. It acts only on the channel that the operator signs in with, and never on anyone else’s account.</p>
+
+<h2>Your data</h2>
+<p>The application accesses only the signed-in channel’s own information and videos. The sign-in token is kept on the
+operator’s own computer, nothing is shared with third parties, and access can be revoked at any time from
+your Google Account’s permissions page.
+See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+
+<h2>YouTube API Services</h2>
+<p>This application uses YouTube API Services. See the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:ordinaryworld.a.b.c@gmail.com">ordinaryworld.a.b.c@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="ja" lang="ja">
+<h1>Wakelight Uploader</h1>
+<p class="meta">YouTube チャンネル <a href="https://www.youtube.com/@Wakelight-f4g">Wakelight</a> の、個人用の投稿ツールです。</p>
+
+<h2>チャンネルについて</h2>
+<p>Wakelight は、真夜中から朝までの長い時間に、ひとりで勉強し、書き、読み、働く人のための、ケルト／中世ファンタジーの
+器楽アンビエントを届けるチャンネルです。一本ごとに場所はひとつ。名前は一度きりで、二度と繰り返しません。
+旅をする楽師と茶白の犬を描いた水彩画とともにお届けします。</p>
+
+<h2>このアプリがすること</h2>
+<p>Wakelight Uploader は、チャンネルの運営者が自分のコンピューター上で使い、YouTube Data API を通じて
+チャンネル自身の動画を公開するための道具です。次のことを行います。</p>
+<ul>
+  <li>完成した動画を非公開でチャンネルに投稿し、決めた日時に公開されるよう予約する</li>
+  <li>各動画のタイトル・説明文・タグ・サムネイルを設定する（英語を既定に、用意がある場合は日本語の翻訳も付ける）</li>
+  <li>投稿の前に、正しいチャンネルでログインしているかを確かめる</li>
+  <li>投稿した動画の処理が終わったかを確かめ、チャンネル自身の動画の状態を読む</li>
+  <li>運営者が新しい版に差し替えるときに限り、チャンネル自身の動画を削除する</li>
+</ul>
+<p><strong>使える人。</strong>Wakelight の運営者だけです。一般には提供しておらず、利用登録もありません。
+運営者がログインしたチャンネルに対してだけ動作し、ほかの人のアカウントには一切触れません。</p>
+
+<h2>データについて</h2>
+<p>このアプリがアクセスするのは、ログインしたチャンネル自身の情報と動画だけです。ログイン用のトークンは運営者のコンピューターの中に保存し、
+第三者には渡しません。アクセスの許可は Google アカウントの権限のページからいつでも取り消せます。
+詳しくは<a href="privacy.html#ja">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>YouTube API サービスの利用</h2>
+<p>このアプリは YouTube API サービスを使用しています。<a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>と
+<a href="https://policies.google.com/privacy">Google プライバシー ポリシー</a>をご覧ください。</p>
+
+<h2>連絡先</h2>
+<p><a href="mailto:ordinaryworld.a.b.c@gmail.com">ordinaryworld.a.b.c@gmail.com</a></p>
+</section>
+
+<footer><nav><a href="privacy.html">Privacy Policy / プライバシーポリシー</a></nav></footer>
+</main>
+</body>
+</html>
